@@ -1,0 +1,2 @@
+total_customers,avg_total_spent,median_total_spent,total_revenue,churn_rate,retention_rate,high_value_at_risk,revenue_at_risk,avg_churn_probability,platinum_customers,gold_customers,silver_customers,bronze_customers,accuracy,precision,recall,f1,roc_auc,report_date
+93396,213.38743093922653,113.03,19929532.5,0.8078183219838109,0.19218167801618913,6439,3739402.17,0.807685529085781,61,12022,58601,22712,0.8224304068522484,0.8170515394909167,0.8224304068522484,0.7624840052445305,0.7738779394201181,2026-03-26
